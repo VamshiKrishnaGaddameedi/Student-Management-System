@@ -1,0 +1,8 @@
+# Sample students.txt format: id|name|age|course|marks
+# Program loads this automatically on start
+
+1|John Doe|20|Computer Science|85.5
+2|Jane Smith|19|Mathematics|92.0
+3|Bob Johnson|21|Physics|78.5
+4|Alice Brown|20|Chemistry|65.0
+5|Charlie Wilson|22|Biology|45.5
